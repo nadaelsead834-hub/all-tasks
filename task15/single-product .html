@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EraSoft</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .cart-link {
+      color: #222;
+      font-size: 1.45rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .cart-link:hover {
+      color: #000;
+    }
+
+    .page-wrapper {
+      min-height: calc(100vh - 60px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+    }
+
+    .product {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(300px, 1fr));
+      gap: 44px;
+      align-items: start;
+      background: #fff;
+      padding: 32px;
+      border-radius: 14px;
+      max-width: 1040px;
+      width: 100%;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .product-image-box {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 16px;
+      min-height: 360px;
+    }
+
+    .product-image-box img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .product-content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .product-category {
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #666;
+      font-weight: 700;
+    }
+
+    .product-title {
+      margin: 0;
+      font-size: 1.85rem;
+      color: #111;
+      font-weight: 700;
+    }
+
+    .product-description {
+      margin: 0;
+      line-height: 1.65;
+      color: #444;
+    }
+
+    .product-meta {
+      background: #f8f9fa;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.94rem;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .product-highlights {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      color: #333;
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    .product-price {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #111;
+      margin-top: 4px;
+    }
+
+    .buy-btn {
+      width: fit-content;
+      padding: 12px 30px;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .buy-btn:hover {
+      background: #000;
+    }
+
+    @media (max-width: 768px) {
+      .product {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .product-title {
+        font-size: 28px;
+      }
+
+      .buy-btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="py-2 shadow-xl bg-white">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="./index.html" class="fs-1 fw-bold text-dark text-decoration-none">
+        EraSoft
+      </a>
+      <a href="#" id="cartLink" class="cart-link" aria-label="Cart">
+        <i class="bi bi-cart"></i>
+      </a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+    <main id="singleProductContainer" class="product"></main>
+  </div>
+
+  <script src="./single-product.js"></script>
+</body>
+</html>
